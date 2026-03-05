@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+sqlalchemy
+psycopg2-binary
+google-generativeai
+langchain
+langchain-google-genai
+pypdf
+python-dotenv
+langchain-text-splitters
+pyjwt
+bcrypt
